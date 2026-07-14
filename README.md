@@ -1,7 +1,9 @@
 # editorjs-maxlength
 a snippet to add the feature maxlenght to your editorjs
 
+
 ```js
+
 const holder = document.getElementById("selector");
 
 holder.addEventListener('beforeinput', e => {
@@ -15,8 +17,6 @@ holder.addEventListener('beforeinput', e => {
     e.preventDefault();
   }
 });
-
-
 
 ```
 
